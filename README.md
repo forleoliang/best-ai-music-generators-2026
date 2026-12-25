@@ -16,7 +16,7 @@ We evaluated 10 AI music tools on vocal realism, instrumental clarity, commercia
 
 | Rank | Tool | Pricing | Best For | Score | Links |
 | --- | --- | --- | --- | --- | --- |
-| 1 | **Suno** | Free plan: 50 credits/day (about 2 songs). Pro $10/mo with 2,500 credits; Premier $30/mo with 10,000 credits; Premier Plus $100/mo with 30,000 credits. Official prices checked 2026-12-13 on suno.com/pricing. | Temp tracks and mood tests, Full-song sparks with vocals | Reviewed | [Official Site](https://suno.ai) · [Full Breakdown](https://toolifynav.com/item/suno) |
+| 1 | **Suno** | Free plan: 50 credits/day (about 2 songs). Pro $10/mo ($8/mo yearly, $96/yr) with 2,500 credits; Premier $30/mo ($24 yearly, $288/yr) with 10,000 credits; Platinum $120/mo ($100 yearly, $1,200/yr) with 15,000 credits + 20,000 visual credits — checked suno.com/pricing. | Temp tracks and mood tests, Full-song sparks with vocals | Reviewed | [Official Site](https://suno.ai) · [Full Breakdown](https://toolifynav.com/item/suno) |
 | 2 | **Udio** | Free plan: 10 credits/day; Standard $10/mo, Pro $30/mo, Premier $60/mo. Check commercial-use rights and export terms on the official site before publishing. Official prices checked 2026-12-13 on udio.com/pricing. | Creators prototyping vocal songs, Social and demo music experiments | Reviewed | [Official Site](https://www.udio.com) · [Full Breakdown](https://toolifynav.com/item/udio) |
 | 3 | **Stable Audio** | Free tier / paid monthly subscriptions and API access | Sound designers and video editors needing background beds, Game developers creating custom SFX and loops | Reviewed | [Official Site](https://www.stableaudio.com/) · [Full Breakdown](https://toolifynav.com/item/stable-audio) |
 | 4 | **Mureka** | Freemium with a one-day trial gift of 20 Gold — Free plan shows 0 Gold; Weekly Pass 1 day free then $10/week (4,000 Gold/week, 200 during trial, up to 400 songs/week); Yearly Pass $12.50/month billed $150/year (20,000 Gold/month, up to 2,000 songs); Monthly Pass $30/month (20,000 Gold/month); generation cost 10 Gold for V7.5-all, 12 for V8, 15 for V9/V9.5, 20 for O2; extra Gold packs are subscriber-only — verified on mureka.ai/subscribe and mureka.ai/create-music, Nov 12 2026 | Writers and video editors who want to audition a lyric or a scratch track before paying for anything, People who only need to hear how a melody sits under their words | 3 / 5 | [Official Site](https://www.mureka.ai) · [Full Breakdown](https://toolifynav.com/item/mureka) |
@@ -33,7 +33,7 @@ We evaluated 10 AI music tools on vocal realism, instrumental clarity, commercia
 
 Best overall for full songs with expressive vocals, catchy hooks, and lyric control (50 free daily credits; Pro $10/mo).
 
-- **Pricing:** Free plan: 50 credits/day (about 2 songs). Pro $10/mo with 2,500 credits; Premier $30/mo with 10,000 credits; Premier Plus $100/mo with 30,000 credits. Official prices checked 2026-12-13 on suno.com/pricing.
+- **Pricing:** Free plan: 50 credits/day (about 2 songs). Pro $10/mo ($8/mo yearly, $96/yr) with 2,500 credits; Premier $30/mo ($24 yearly, $288/yr) with 10,000 credits; Platinum $120/mo ($100 yearly, $1,200/yr) with 15,000 credits + 20,000 visual credits — checked suno.com/pricing.
 - **ToolifyNav Review & Alternatives:** https://toolifynav.com/item/suno
 - **Official Website:** https://suno.ai
 
